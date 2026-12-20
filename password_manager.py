@@ -2,6 +2,7 @@
 import json
 import os
 from src.encryption import get_cipher
+from src.password_generator import generate_password
 
 DATA_FILE = "passwords.json"
 cipher = get_cipher()
@@ -84,8 +85,7 @@ def delete_password():
         print("Record deleted.")
     else:
         print("Website not found.")
-
-
+        
 def main():
     while True:
         print("\n===== PASSWORD MANAGER =====")
@@ -93,7 +93,8 @@ def main():
         print("2. View websites")
         print("3. Search password")
         print("4. Delete password")
-        print("5. Exit")
+        print("5. Generate password")
+        print("6. Exit")
 
         choice = input("Choose an option: ").strip()
 
@@ -106,6 +107,8 @@ def main():
         elif choice == "4":
             delete_password()
         elif choice == "5":
+            print("Generated password:", generate_password())
+        elif choice == "6":
             print("Goodbye!")
             break
         else:
@@ -114,3 +117,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
