@@ -1,52 +1,62 @@
 
 # 🔐 Python Password Manager
 
-A simple password manager built using Python to securely store and manage account credentials through encrypted local storage.
+A Python-based password manager mini-project that demonstrates encryption, file handling, JSON data storage, and modular programming.
 
-## Features
+## 📌 Project Overview
 
-- Add website credentials
-- Store usernames and passwords
-- Encrypt stored password data
-- Save data locally
-- Simple menu-driven interface
+This project allows users to manage website login records through a simple command-line interface.
 
-## Technologies Used
+## ✨ Features
 
-- Python
-- Cryptography Library
+- Add password records
+- View saved website names
+- Search for a website record
+- Delete saved records
+- Encrypt stored data using Fernet
+- Store records in JSON format
+
+## 🛠️ Technologies Used
+
+- Python 3
 - JSON
-- File Handling
+- OS module
+- Cryptography (Fernet)
 
-## Installation
+## 📂 Project Structure
 
-1. Clone the repository:
-
-   git clone YOUR_REPOSITORY_URL
-
-2. Install dependencies:
-
-   pip install -r requirements.txt
-
-3. Run the application:
-
-   python password_manager.py
-
-## Project Structure
-
+```text
 python-password-manager/
 │
+├── src/
+│   └── encryption.py
+├── tests/
+│   └── test_password_manager.py
 ├── password_manager.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+├── .gitignore
+└── README.md
+```
 
-## Security Note
+## ⚙️ Installation
 
-This is an educational project. Do not use it to store real or sensitive passwords. The current version is a learning prototype, not a production-ready password manager.
+1. Clone the repository.
+2. Install dependencies:
 
-## Author
+```bash
+pip install -r requirements.txt
+```
 
-Akshaya Shree N K
+3. Run the program from the project root:
 
-B.Tech Information Technology
+```bash
+python password_manager.py
+```
+
+## 🔒 Security Note
+
+This is an educational mini-project, not a production-ready password vault. Do not use real passwords or sensitive credentials.
+
+## 👩‍💻 Author
+
+Akshayashree
