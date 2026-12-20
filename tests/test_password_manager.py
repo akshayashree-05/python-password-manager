@@ -1,25 +1,21 @@
 
 import unittest
+from src.password_generator import generate_password
 
 
-class TestPasswordManager(unittest.TestCase):
+class TestPasswordGenerator(unittest.TestCase):
 
-    def test_website_name(self):
-        website = "github.com"
-        self.assertEqual(website, "github.com")
+    def test_default_password_length(self):
+        password = generate_password()
+        self.assertEqual(len(password), 16)
 
-    def test_empty_website(self):
-        website = ""
-        self.assertEqual(website, "")
+    def test_custom_password_length(self):
+        password = generate_password(20)
+        self.assertEqual(len(password), 20)
 
-    def test_password_data(self):
-        record = {
-            "username": "student",
-            "password": "sample123"
-        }
-
-        self.assertIn("username", record)
-        self.assertIn("password", record)
+    def test_short_password_length(self):
+        with self.assertRaises(ValueError):
+            generate_password(5)
 
 
 if __name__ == "__main__":
