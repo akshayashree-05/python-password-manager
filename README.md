@@ -1,35 +1,32 @@
 
 # 🔐 Python Password Manager
 
-A Python-based password manager mini-project that demonstrates encryption, file handling, JSON data storage, and modular programming.
+A Python mini-project that demonstrates password management, encryption, modular programming and file handling.
 
-## 📌 Project Overview
+## Features
 
-This project allows users to manage website login records through a simple command-line interface.
-
-## ✨ Features
-
-- Add password records
+- Add website login records
 - View saved website names
-- Search for a website record
-- Delete saved records
-- Encrypt stored data using Fernet
-- Store records in JSON format
+- Search saved records
+- Delete records
+- Generate random passwords
+- Encrypt locally stored data using Fernet
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3
 - JSON
-- OS module
-- Cryptography (Fernet)
+- Cryptography
+- Unittest
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 python-password-manager/
-│
 ├── src/
-│   └── encryption.py
+│   ├── __init__.py
+│   ├── encryption.py
+│   └── password_generator.py
 ├── tests/
 │   └── test_password_manager.py
 ├── password_manager.py
@@ -38,25 +35,31 @@ python-password-manager/
 └── README.md
 ```
 
-## ⚙️ Installation
+## Installation
 
-1. Clone the repository.
-2. Install dependencies:
+Install the required dependency:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the program from the project root:
+## Run the Project
 
 ```bash
 python password_manager.py
 ```
 
-## 🔒 Security Note
+## Run Tests
 
-This is an educational mini-project, not a production-ready password vault. Do not use real passwords or sensitive credentials.
+```bash
+python -m unittest discover -s tests
+```
 
-## 👩‍💻 Author
+## Security Note
+
+This is an educational project and is not a production-ready password vault. Do not store real passwords or sensitive credentials.
+
+## Author
 
 Akshayashree
+
